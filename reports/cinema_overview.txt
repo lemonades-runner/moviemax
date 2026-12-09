@@ -1,0 +1,21 @@
+MOVIEMAX CINEMA OVERVIEW
+Generated: 2026-10-27 17:48
+Movies: 3
+Halls: 2
+Showtimes: 4
+Active bookings: 3
+Cancelled bookings: 1
+Scheduled showtimes: 3
+Showing showtimes: 0
+Completed showtimes: 1
+Cancelled showtimes: 0
+
+Seat occupancy counts seats in active bookings, whether paid or unpaid.
+S001 | The Last Orbit | Hall One | 2026-10-28 18:00
+  scheduled: 2/20 seats (10.0%)
+S002 | A Sunny Weekend | Hall One | 2026-10-28 21:00
+  scheduled: 1/20 seats (5.0%)
+S003 | River of Stars | Hall Two | 2026-10-29 16:00
+  scheduled: 0/15 seats (0.0%)
+S004 | The Last Orbit | Hall Two | 2026-10-26 18:00
+  completed: 1/15 seats (6.7%)

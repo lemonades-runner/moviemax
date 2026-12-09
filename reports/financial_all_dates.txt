@@ -1,0 +1,32 @@
+MOVIEMAX FINANCIAL SUMMARY
+Generated: 2026-10-27 17:48
+Payment date scope: all dates
+
+CURRENT PAYMENT STATUS TOTALS
+Paid records: 2
+Retained paid amount: MYR 50.00
+Refunded records: 1
+Amount on refunded records: MYR 20.00
+Void records: 0
+Amount on void records: MYR 0.00
+
+MOVIE SALES FOR THE SELECTED PAYMENT DATE SCOPE
+Movie | Current paid tickets | Retained amount | Refund due
+M001 The Last Orbit | 3 | MYR 50.00 | MYR 0.00
+
+ALL-DATE UNPAID ACTIVE BOOKINGS
+B002 | MYR 15.00
+Total unpaid active bookings: 1
+Total unpaid booking amount: MYR 15.00
+
+ALL-DATE REFUNDS DUE ON CANCELLED BOOKINGS
+None.
+Total refund due: MYR 0.00
+
+REPORT BASIS
+Revenue means amounts on records whose current status is paid.
+Paid tickets include cancelled bookings still awaiting a refund.
+The date filter uses paid_at, not the movie showtime date.
+Voided/refunded amounts are excluded from retained paid revenue.
+Unpaid bookings and refunds due are current balances across all dates.
+This is a current-status summary, not a dated cash-flow ledger.

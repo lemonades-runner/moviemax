@@ -1,0 +1,10 @@
+MOVIEMAX CUSTOMER HISTORY
+Generated: 2026-10-27 17:48
+Customer: C001 - Alex
+
+B001 | The Last Orbit | 2026-10-28 18:00
+  Seats: 1;2; type: adult; total: MYR 40.00
+  Status: active; payment: paid
+B003 | The Last Orbit | 2026-10-26 18:00
+  Seats: 1; type: child; total: MYR 10.00
+  Status: active; payment: paid

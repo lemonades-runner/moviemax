@@ -1,0 +1,4 @@
+payment_id,booking_id,amount_cents,status,paid_at,updated_at
+P001,B001,4000,paid,2026-10-27 17:40,2026-10-27 17:40
+P002,B003,1000,paid,2026-10-26 15:05,2026-10-26 15:05
+P003,B004,2000,refunded,2026-10-27 17:40,2026-10-27 17:40

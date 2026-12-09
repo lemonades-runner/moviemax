@@ -1,0 +1,16 @@
+MOVIEMAX BOOKING REPORT
+Generated: 2026-10-27 17:48
+Showtime date: all dates
+Booking value is not paid revenue.
+
+S001 | The Last Orbit | 2026-10-28 18:00
+  B001 | C001 | seats 1;2 | MYR 40.00 | active | paid
+S002 | A Sunny Weekend | 2026-10-28 21:00
+  B002 | C002 | seats 3 | MYR 15.00 | active | unpaid
+S003 | River of Stars | 2026-10-29 16:00
+  B004 | C003 | seats 5 | MYR 20.00 | cancelled | no current payment
+S004 | The Last Orbit | 2026-10-26 18:00
+  B003 | C001 | seats 1 | MYR 10.00 | active | paid
+Active bookings: 3
+Active booked seats: 4
+Active booking value: MYR 65.00

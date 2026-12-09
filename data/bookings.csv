@@ -1,0 +1,5 @@
+booking_id,customer_id,showtime_id,seats,ticket_type,total_cents,status,created_at
+B001,C001,S001,1;2,adult,4000,active,2026-10-27 17:40
+B002,C002,S002,3,student,1500,active,2026-10-27 17:40
+B003,C001,S004,1,child,1000,active,2026-10-26 15:00
+B004,C003,S003,5,adult,2000,cancelled,2026-10-27 17:40

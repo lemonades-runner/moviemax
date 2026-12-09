@@ -1,0 +1,5 @@
+showtime_id,movie_id,hall_id,start_time,status
+S001,M001,H001,2026-10-28 18:00,scheduled
+S002,M002,H001,2026-10-28 21:00,scheduled
+S003,M003,H002,2026-10-29 16:00,scheduled
+S004,M001,H002,2026-10-26 18:00,completed
